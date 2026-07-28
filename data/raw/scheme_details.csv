@@ -1,0 +1,7 @@
+scheme_code,expense_ratio_pct,exit_load_terms,benchmark_index,min_sip_amount,min_lumpsum_amount
+125497,0.68,1% if redeemed within 1 year,NIFTY Smallcap 250 TRI,500,5000
+119551,0.85,1% if redeemed within 1 year,NIFTY 50 TRI,500,5000
+120503,0.92,1% if redeemed within 1 year,NIFTY 50 TRI,100,5000
+118632,0.78,1% if redeemed within 1 year,NIFTY 100 TRI,100,1000
+119092,1.05,1% if redeemed within 1 year,NIFTY 50 TRI,500,5000
+120841,0.82,1% if redeemed within 1 year,NIFTY 50 TRI,100,1000

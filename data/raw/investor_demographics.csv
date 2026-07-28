@@ -1,0 +1,21 @@
+investor_id,age,gender,city_tier,risk_appetite,annual_income_lakhs
+INV_1001,60,Female,Tier 1,Moderate,12.84
+INV_1002,50,Female,Tier 1,Conservative,6.81
+INV_1003,36,Female,Tier 2,Moderate,18.01
+INV_1004,64,Female,Tier 1,Moderate,20.55
+INV_1005,29,Male,Tier 2,Moderate,15.85
+INV_1006,42,Male,Tier 2,Moderate,38.15
+INV_1007,60,Female,Tier 1,Moderate,19.27
+INV_1008,40,Female,Tier 2,Moderate,16.24
+INV_1009,44,Female,Tier 1,Moderate,26.71
+INV_1010,32,Male,Tier 1,Conservative,10.64
+INV_1011,32,Female,Tier 3,Aggressive,37.09
+INV_1012,45,Male,Tier 3,Moderate,7.98
+INV_1013,57,Male,Tier 3,Moderate,44.48
+INV_1014,61,Male,Tier 1,Moderate,35.89
+INV_1015,45,Male,Tier 1,Moderate,12.95
+INV_1016,24,Male,Tier 2,Moderate,5.22
+INV_1017,43,Female,Tier 1,Moderate,37.62
+INV_1018,23,Female,Tier 1,Aggressive,33.27
+INV_1019,45,Female,Tier 1,Aggressive,34.16
+INV_1020,51,Female,Tier 1,Moderate,35.85
